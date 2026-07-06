@@ -86,3 +86,7 @@ This project is licensed under the MIT License — see [LICENSE](LICENSE) for de
 ## Author
 
 **cmarfil** — [GitHub](https://github.com/cmarfil)
+
+## Special Thanks
+
+Shoutout to my 9-year-old son, who discovered this problem while building a creeper farm in a savanna biome and watched his snow golem army melt away in real time. He also volunteered as the official tester — thanks buddy, this one's for you! ⛄🔥
