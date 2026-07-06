@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "hot_snow_golems",
+	"version": "${version}",
+	"name": "Hot Snow Golems",
+	"description": "Snow Golems can now survive in hot biomes! No more melting in deserts, jungles, badlands, or the Nether.",
+	"authors": [
+		"cmarfil"
+	],
+	"contact": {
+		"homepage": "https://github.com/cmarfil/HotSnowGolems",
+		"sources": "https://github.com/cmarfil/HotSnowGolems",
+		"issues": "https://github.com/cmarfil/HotSnowGolems/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/hot_snow_golems/icon.jpg",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.cmarfil.hotsnowgolems.HotSnowGolems"
+		]
+	},
+	"mixins": [
+		"hot_snow_golems.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
